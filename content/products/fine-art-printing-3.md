@@ -1,6 +1,6 @@
 ---
 title: 'Fine Art Printing Workshop'
-date: "2025-12-01"
+date: "2026-12-01"
 subtitle: '<span class="dark-red">Hands-on printing of <span class="fw7">your pictures</span> on our professional large-format printers.</span>'
 location: "Havre de Grace, MD"
 sideline: 'Workshop | Printing | Fine Art'
@@ -12,18 +12,18 @@ background: 'bg-top'
 types:
   - workshop
 product:
-  data_item_id: WFP20260801
+  data_item_id: WFP20270911
   data_item_name: "Fine Art Printing"
-  data_item_price: 795.00
+  data_item_price: 800.00
   data_item_description: "Take home your photos as large format fine art prints."
   data_item_image: "/images/bli/2018/09/Lester-Picker_07.jpg"
   data_item_categories: "workshop"
   data_item_shippable: "false"
-  event_date: 2026-08-01T08:30:00Z
+  event_date: 2027-09-11T08:30:00Z
   notes: "Fine Art printing workshop. Take home large format fine art prints."
   bcolor: "black"
-  soldout: true
-weight: 15
+  soldout: false
+weight: 57
 draft: false
 ---
 > This was the perfect workshop for me. It allowed me to separate the theory from the practice and understand the practice of fine art printing with one-on-one guidance from the master artist, Les Picker, and master printer Bob Boyer.<cite>Gary Schubert, Pennsylvania</cite>
