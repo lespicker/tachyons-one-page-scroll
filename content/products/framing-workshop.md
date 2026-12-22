@@ -24,7 +24,7 @@ product:
   notes: "Print framing workshop. Traditional mounting, matting, and framing as well as alternative mounting and open framing techniques."
   bcolor: "black"
 weight: 10
-draft: false
+draft: true
 ---
 **Starting at 8:15AM Saturday April 11th and ending 5:00PM Sunday April 12th**
 
