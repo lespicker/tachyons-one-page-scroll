@@ -1,0 +1,70 @@
+{{ define "main" }}
+  <section class="vh-25 flex items-center justify-center bg-center cover bg-black white" style="background-image:url({{.Params.image}}) ;">
+    <h1 class="f2 f-headline-ns fw9 lh-solid mv0 tc">{{.Title}}</h1>
+  </section>
+
+  {{/* $paginator := .Paginate .Pages */}}
+
+  <div class="relative z-0 cf mv4 mv6-ns mh2 mh4-ns">
+
+  {{ $pages := .Pages.ByWeight }}
+  {{ if and (eq .Data.Plural "types") (eq .Data.Term "workshop") }}
+    {{ $pages = sort .Pages "Params.product.event_date" "asc" }}
+  {{ end }}
+
+  {{ range $pages }}
+  {{ if isset .Params "image" }}
+    {{ $img := .Resources.GetMatch (.Params.image) }}
+    {{ if $img }}
+      {{ $.Scratch.Set "img" $img.RelPermalink }}
+    {{ else }}
+      {{ $.Scratch.Set "img" .Params.image }}
+    {{ end }}
+  {{ end }}
+
+  {{/* partial "big-block" (dict "img" ($.Scratch.Get "img") "title" .Title ( cond (isset .Params "subtitle") "subtitle" "") .Params.subtitle (cond (isset .Params "sideline") "sideline" "") .Params.sideline ( cond (isset .Params "sidecolor") "sidecolor" "" ) .Params.sidecolor "button" "Read More" "bnlink" .Permalink (cond (isset .Params "bcolor") "bcolor" "") .Params.bcolor "bg" .Params.background) */}}
+
+    <article class="fl w-100 w-third-ns center pa2 pa4-ns">
+      <div class="aspect-ratio aspect-ratio--6x4">
+        <div class="aspect-ratio--object cover bg-center flex flex-wrap items-center justify-center bg-black" style="background-image:url({{($.Scratch.Get "img")}}) ;">
+          <div class="absolute top-0 left-0 w-100 h-100" style="background-image: linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3));"></div>
+            <div class="relative w-100 tc">
+            <h2 class="white tc mt0 mb2 ph3 db w-100 f3 fw9 lh-solid">{{ .Title | plainify }}</h2>
+            {{ with .Params.product.event_date }}
+            <h3 class="w-100 mv0 lh-title f4 fw9 white tc">{{ dateFormat "Jan 2, 2006" . }}</h3>
+            {{ end }}
+          </div>
+          <a href="{{.Permalink}}" class="relative db f6 link  br2 ba ph3 pv2 mb2 dib white hover-black hover-bg-white b--white ttu">More Info</a>
+        </div>
+      </div>
+    </article>
+
+  {{ end }}
+
+  </div> 
+
+  <ul class="flex justify-between items-center pv4 ph4 list f3 fw7 ttu">
+
+  {{/* if $paginator.HasPrev }}
+  <li class="dib">
+    <a href="{{ $paginator.Prev.URL }}" class="link black-70 dim">
+      « Newer
+    </a>
+  </li>
+  {{ end }}
+
+  {{ if $paginator.HasNext }}
+  <li class="dib">
+    <a href="{{ $paginator.Next.URL }}" class="link black-70 dim">
+      Older »
+    </a>
+  </li>
+  {{ end */}}
+
+</ul>
+
+{{ end }}
+
+{{ define "footer" }}
+  {{ partial "footer" . }}
+{{ end }}
