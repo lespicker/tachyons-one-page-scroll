@@ -39,7 +39,7 @@ And unlike virtually all printing workshops you will see advertised, we never ac
 
 ### About Us
 
-Les Picker is an award-winning freelance photographer with credits in National Geographic publications and dozens of magazines, books and newspapers. His prints are featured in permanent exhibitions. His blog is followed by passionate photographers worldwide. Les is the Master Photographer for Museo Fine Art papers. He is a faculty member of the Nikonians Academy, where he leads photography workshops and tours worldwide. Les was named a Moab Master for his excellence in fine art printing.
+Les Picker is an award-winning freelance photographer with credits in National Geographic publications and dozens of magazines, books and newspapers. His prints are featured in permanent exhibitions. His blog is followed by passionate photographers worldwide. Les is the Master Photographer for Museo Fine Art papers. Les was named a Moab Master for his excellence in fine art printing.
 
 Robert Boyer is the Master Printmaker for Lester Picker Fine Art Photography. Bob’s meticulous work and dynamic prints of Les’ work can be seen in permanent exhibits, exhibitions, offices, and private homes.
 
